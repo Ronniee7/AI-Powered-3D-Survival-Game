@@ -1,0 +1,58 @@
+{
+  "world": {
+    "half_size": 45,
+    "day_length_seconds": 120,
+    "days_to_win": 3,
+    "night_starts_at": 0.6,
+    "tree_count": 70,
+    "rock_count": 22,
+    "bush_count": 25,
+    "pond_count": 4
+  },
+  "player": {
+    "walk_speed": 6,
+    "sprint_speed": 9,
+    "sneak_speed": 3,
+    "max_health": 100,
+    "stamina_drain_per_second": 22,
+    "stamina_regen_per_second": 12
+  },
+  "survival": {
+    "hunger_drain_per_second": 0.65,
+    "thirst_drain_per_second": 0.9,
+    "warmth_drain_per_second_at_night": 1.6,
+    "warmth_regen_per_second": 8,
+    "damage_per_second_when_starving": 2.5
+  },
+  "combat": {
+    "spear_damage": 34,
+    "stone_spear_damage": 60,
+    "attack_cooldown_seconds": 0.45,
+    "attack_range": 3.2
+  },
+  "crafting": {
+    "campfire_wood_cost": 3,
+    "campfire_lifetime_seconds": 60,
+    "campfire_warmth_radius": 7,
+    "campfire_repel_radius": 8,
+    "stone_spear_wood_cost": 2,
+    "stone_spear_stone_cost": 2
+  },
+  "food": {
+    "cooked_meat_hunger": 45,
+    "cooked_meat_health": 12,
+    "berries_hunger": 15,
+    "raw_meat_hunger": 25,
+    "raw_meat_damage": 8,
+    "berry_regrow_seconds": 40
+  },
+  "spawning": {
+    "starting_hunters": 5,
+    "starting_deer": 10,
+    "min_deer": 6,
+    "max_bears": 2,
+    "bear_chance": 0.2,
+    "extra_hunters_per_day": 1,
+    "min_spawn_distance_from_player": 25
+  }
+}
